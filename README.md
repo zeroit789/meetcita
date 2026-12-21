@@ -5,7 +5,7 @@
 [![CI](https://github.com/zeroit789/meetcita/actions/workflows/ci.yml/badge.svg)](https://github.com/zeroit789/meetcita/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/github/license/zeroit789/meetcita)](LICENSE)
 ![PHP ≥ 8.4.1](https://img.shields.io/badge/PHP-%E2%89%A5%208.4.1-777BB4?logo=php&logoColor=white)
-![Laravel 13.43](https://img.shields.io/badge/Laravel-13.43-FF2D20?logo=laravel&logoColor=white)
+![Laravel 13.48](https://img.shields.io/badge/Laravel-13.48-FF2D20?logo=laravel&logoColor=white)
 ![Livewire 4.4](https://img.shields.io/badge/Livewire-4.4-4E56A6?logo=livewire&logoColor=white)
 ![Tailwind CSS 4.3](https://img.shields.io/badge/Tailwind%20CSS-4.3-06B6D4?logo=tailwindcss&logoColor=white)
 
@@ -130,19 +130,19 @@ Versiones exactas de `composer.lock` y `pnpm-lock.yaml`:
 | Pieza | Versión |
 |---|---|
 | PHP | ≥ 8.4.1 (`composer.json`; lo piden también los paquetes de Symfony 8 del lockfile) |
-| laravel/framework | 13.43.0 |
-| livewire/livewire | 4.4.8 |
-| google/apiclient | 2.20.1 |
-| altcha-org/altcha (captcha, servidor) | 2.4.0 |
-| altcha (captcha, navegador) | 3.7.0 |
+| laravel/framework | 13.48.0 |
+| livewire/livewire | 4.4.13 |
+| google/apiclient | 2.20.3 |
+| altcha-org/altcha (captcha, servidor) | 2.5.0 |
+| altcha (captcha, navegador) | 3.8.0 |
 | laravel/tinker | 3.2.0 |
-| laravel/pint (dev) | 1.32.3 |
-| phpunit/phpunit (dev) | 13.4.8 |
+| laravel/pint (dev) | 1.33.0 |
+| phpunit/phpunit (dev) | 13.5.4 |
 | laravel/pail (dev) | 1.3.0 |
 | tailwindcss / @tailwindcss/vite | 4.3.5 |
-| vite | 8.3.8 |
+| vite | 8.4.1 |
 | laravel-vite-plugin | 3.2.1 |
-| concurrently (dev) | 10.0.7 |
+| concurrently (dev) | 10.1.0 |
 | pnpm (`packageManager`) | 12.5.1 |
 
 Base de datos: SQLite por defecto. También funciona con PostgreSQL y MySQL/MariaDB (ver [Limitaciones conocidas](#limitaciones-conocidas)).
@@ -664,19 +664,19 @@ Exact versions from `composer.lock` and `pnpm-lock.yaml`:
 | Component | Version |
 |---|---|
 | PHP | ≥ 8.4.1 (`composer.json`; also required by the Symfony 8 packages in the lockfile) |
-| laravel/framework | 13.43.0 |
-| livewire/livewire | 4.4.8 |
-| google/apiclient | 2.20.1 |
-| altcha-org/altcha (captcha, server) | 2.4.0 |
-| altcha (captcha, browser) | 3.7.0 |
+| laravel/framework | 13.48.0 |
+| livewire/livewire | 4.4.13 |
+| google/apiclient | 2.20.3 |
+| altcha-org/altcha (captcha, server) | 2.5.0 |
+| altcha (captcha, browser) | 3.8.0 |
 | laravel/tinker | 3.2.0 |
-| laravel/pint (dev) | 1.32.3 |
-| phpunit/phpunit (dev) | 13.4.8 |
+| laravel/pint (dev) | 1.33.0 |
+| phpunit/phpunit (dev) | 13.5.4 |
 | laravel/pail (dev) | 1.3.0 |
 | tailwindcss / @tailwindcss/vite | 4.3.5 |
-| vite | 8.3.8 |
+| vite | 8.4.1 |
 | laravel-vite-plugin | 3.2.1 |
-| concurrently (dev) | 10.0.7 |
+| concurrently (dev) | 10.1.0 |
 | pnpm (`packageManager`) | 12.5.1 |
 
 Database: SQLite by default. PostgreSQL and MySQL/MariaDB also work (see [Known limitations](#known-limitations)).

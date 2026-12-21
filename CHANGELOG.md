@@ -3,6 +3,20 @@
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y las versiones siguen [SemVer](https://semver.org/lang/es/).
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [SemVer](https://semver.org/).
 
+## [Sin publicar · Unreleased]
+
+### Seguridad · Security
+
+- **ES:** Laravel 13.48.0, Symfony 8.2.2 (avisos del 16-12-2026), Guzzle 8.8.1, Livewire 4.4.13 y `altcha-org/altcha` 2.5.0 (versión de seguridad del captcha). `composer audit` y `pnpm audit` limpios.
+  **EN:** Laravel 13.48.0, Symfony 8.2.2 (advisories of 2026-12-16), Guzzle 8.8.1, Livewire 4.4.13 and `altcha-org/altcha` 2.5.0 (captcha security release). Clean `composer audit` and `pnpm audit`.
+
+### Cambiado · Changed
+
+- **ES:** `altcha` 3.8.0 (captcha del navegador: conserva el foco del teclado tras el clic), `vite` 8.4.1, `concurrently` 10.1.0 (dev), `phpunit/phpunit` 13.5.4 (dev) y `laravel/pint` 1.33.0 (dev).
+  **EN:** `altcha` 3.8.0 (browser captcha: keeps keyboard focus after a click), `vite` 8.4.1, `concurrently` 10.1.0 (dev), `phpunit/phpunit` 13.5.4 (dev) and `laravel/pint` 1.33.0 (dev).
+- **ES:** CI: `shivammathur/setup-php` 2.41.0 y `actions/setup-node` v7.2.0, fijadas por SHA completo.
+  **EN:** CI: `shivammathur/setup-php` 2.41.0 and `actions/setup-node` v7.2.0, pinned by full SHA.
+
 ## [1.0.1] — 2026-11-23
 
 ### Cambiado · Changed
