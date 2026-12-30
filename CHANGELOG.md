@@ -3,6 +3,18 @@
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y las versiones siguen [SemVer](https://semver.org/lang/es/).
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [SemVer](https://semver.org/).
 
+## [1.0.3] — 2026-12-30
+
+### Arreglado · Fixed
+
+- **ES:** El captcha podía acabar en error al pulsar la casilla sin haber tocado antes el formulario, que es lo que ocurre en Safari: desde la 3.8.0, `altcha` lanza dos comprobaciones a la vez con `auto="onfocus"`. Se vuelve a la 3.7.0 y Dependabot no propone versiones posteriores.
+  **EN:** The captcha could end in an error when the checkbox was clicked before touching the form, which is what happens in Safari: since 3.8.0, `altcha` starts two checks at once with `auto="onfocus"`. Back to 3.7.0, and Dependabot no longer suggests later versions.
+
+### Cambiado · Changed
+
+- **ES:** Laravel 13.50.0, componentes de Symfony 8.2.3, Guzzle 8.9.1, `vite` 8.4.6, `laravel-vite-plugin` 3.2.2 y `phpunit/phpunit` 13.5.7 (dev).
+  **EN:** Laravel 13.50.0, Symfony components 8.2.3, Guzzle 8.9.1, `vite` 8.4.6, `laravel-vite-plugin` 3.2.2 and `phpunit/phpunit` 13.5.7 (dev).
+
 ## [1.0.2] — 2026-12-30
 
 ### Seguridad · Security

@@ -38,6 +38,13 @@ updates:
     groups:
       npm-minor:
         update-types: [minor, patch]
+    # ES: ALTCHA se queda en 3.7.0: desde la 3.8, con auto="onfocus", pulsar la casilla sin
+    #     foco previo (Safari) lanza dos comprobaciones y puede acabar en error.
+    # EN: ALTCHA stays on 3.7.0: since 3.8, with auto="onfocus", clicking the checkbox without
+    #     prior focus (Safari) starts two checks and can end in an error.
+    ignore:
+      - dependency-name: altcha
+        versions: ['>=3.8.0']
 
   # ES: GitHub Actions (fijadas por SHA; Dependabot actualiza el SHA y el comentario).
   # EN: GitHub Actions (pinned by SHA; Dependabot updates the SHA and the comment).

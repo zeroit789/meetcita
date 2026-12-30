@@ -130,18 +130,18 @@ Versiones exactas de `composer.lock` y `pnpm-lock.yaml`:
 | Pieza | Versión |
 |---|---|
 | PHP | ≥ 8.4.1 (`composer.json`; lo piden también los paquetes de Symfony 8 del lockfile) |
-| laravel/framework | 13.48.0 |
+| laravel/framework | 13.50.0 |
 | livewire/livewire | 4.4.14 |
 | google/apiclient | 2.20.3 |
 | altcha-org/altcha (captcha, servidor) | 2.5.0 |
-| altcha (captcha, navegador) | 3.8.0 |
+| altcha (captcha, navegador) | 3.7.0 |
 | laravel/tinker | 3.2.0 |
 | laravel/pint (dev) | 1.33.0 |
-| phpunit/phpunit (dev) | 13.5.4 |
+| phpunit/phpunit (dev) | 13.5.7 |
 | laravel/pail (dev) | 1.3.0 |
 | tailwindcss / @tailwindcss/vite | 4.3.5 |
-| vite | 8.4.1 |
-| laravel-vite-plugin | 3.2.1 |
+| vite | 8.4.6 |
+| laravel-vite-plugin | 3.2.2 |
 | concurrently (dev) | 10.1.0 |
 | pnpm (`packageManager`) | 12.30.1 |
 
@@ -664,18 +664,18 @@ Exact versions from `composer.lock` and `pnpm-lock.yaml`:
 | Component | Version |
 |---|---|
 | PHP | ≥ 8.4.1 (`composer.json`; also required by the Symfony 8 packages in the lockfile) |
-| laravel/framework | 13.48.0 |
+| laravel/framework | 13.50.0 |
 | livewire/livewire | 4.4.14 |
 | google/apiclient | 2.20.3 |
 | altcha-org/altcha (captcha, server) | 2.5.0 |
-| altcha (captcha, browser) | 3.8.0 |
+| altcha (captcha, browser) | 3.7.0 |
 | laravel/tinker | 3.2.0 |
 | laravel/pint (dev) | 1.33.0 |
-| phpunit/phpunit (dev) | 13.5.4 |
+| phpunit/phpunit (dev) | 13.5.7 |
 | laravel/pail (dev) | 1.3.0 |
 | tailwindcss / @tailwindcss/vite | 4.3.5 |
-| vite | 8.4.1 |
-| laravel-vite-plugin | 3.2.1 |
+| vite | 8.4.6 |
+| laravel-vite-plugin | 3.2.2 |
 | concurrently (dev) | 10.1.0 |
 | pnpm (`packageManager`) | 12.30.1 |
 
