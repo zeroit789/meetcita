@@ -131,7 +131,7 @@ Versiones exactas de `composer.lock` y `pnpm-lock.yaml`:
 |---|---|
 | PHP | ≥ 8.4.1 (`composer.json`; lo piden también los paquetes de Symfony 8 del lockfile) |
 | laravel/framework | 13.48.0 |
-| livewire/livewire | 4.4.13 |
+| livewire/livewire | 4.4.14 |
 | google/apiclient | 2.20.3 |
 | altcha-org/altcha (captcha, servidor) | 2.5.0 |
 | altcha (captcha, navegador) | 3.8.0 |
@@ -143,7 +143,7 @@ Versiones exactas de `composer.lock` y `pnpm-lock.yaml`:
 | vite | 8.4.1 |
 | laravel-vite-plugin | 3.2.1 |
 | concurrently (dev) | 10.1.0 |
-| pnpm (`packageManager`) | 12.5.1 |
+| pnpm (`packageManager`) | 12.30.1 |
 
 Base de datos: SQLite por defecto. También funciona con PostgreSQL y MySQL/MariaDB (ver [Limitaciones conocidas](#limitaciones-conocidas)).
 
@@ -665,7 +665,7 @@ Exact versions from `composer.lock` and `pnpm-lock.yaml`:
 |---|---|
 | PHP | ≥ 8.4.1 (`composer.json`; also required by the Symfony 8 packages in the lockfile) |
 | laravel/framework | 13.48.0 |
-| livewire/livewire | 4.4.13 |
+| livewire/livewire | 4.4.14 |
 | google/apiclient | 2.20.3 |
 | altcha-org/altcha (captcha, server) | 2.5.0 |
 | altcha (captcha, browser) | 3.8.0 |
@@ -677,7 +677,7 @@ Exact versions from `composer.lock` and `pnpm-lock.yaml`:
 | vite | 8.4.1 |
 | laravel-vite-plugin | 3.2.1 |
 | concurrently (dev) | 10.1.0 |
-| pnpm (`packageManager`) | 12.5.1 |
+| pnpm (`packageManager`) | 12.30.1 |
 
 Database: SQLite by default. PostgreSQL and MySQL/MariaDB also work (see [Known limitations](#known-limitations)).
 

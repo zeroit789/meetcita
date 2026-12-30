@@ -3,12 +3,16 @@
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y las versiones siguen [SemVer](https://semver.org/lang/es/).
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [SemVer](https://semver.org/).
 
-## [Sin publicar · Unreleased]
+## [1.0.2] — 2026-12-30
 
 ### Seguridad · Security
 
-- **ES:** Laravel 13.48.0, Symfony 8.2.2 (avisos del 16-12-2026), Guzzle 8.8.1, Livewire 4.4.13 y `altcha-org/altcha` 2.5.0 (versión de seguridad del captcha). `composer audit` y `pnpm audit` limpios.
-  **EN:** Laravel 13.48.0, Symfony 8.2.2 (advisories of 2026-12-16), Guzzle 8.8.1, Livewire 4.4.13 and `altcha-org/altcha` 2.5.0 (captcha security release). Clean `composer audit` and `pnpm audit`.
+- **ES:** 🔴 **Actualiza cuanto antes.** Livewire 4.4.14 corrige una ejecución remota de código en componentes con paginación ([GHSA-cj62-77f8-5j8p](https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p), crítica). El panel de citas usa paginación. `composer.json` exige ahora la 4.4.14 como mínimo.
+  **EN:** 🔴 **Update as soon as possible.** Livewire 4.4.14 fixes a remote code execution in paginated components ([GHSA-cj62-77f8-5j8p](https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p), critical). The appointments panel uses pagination. `composer.json` now requires 4.4.14 or later.
+- **ES:** `egulias/email-validator` 4.0.7 (inyección de órdenes SMTP, alta), `league/commonmark` 2.12.2, `nesbot/carbon` 3.17.0, `nette/utils` 4.1.7 y pnpm 12.30.1 (escritura fuera de su almacén, crítica; solo afecta al compilar).
+  **EN:** `egulias/email-validator` 4.0.7 (SMTP command injection, high), `league/commonmark` 2.12.2, `nesbot/carbon` 3.17.0, `nette/utils` 4.1.7 and pnpm 12.30.1 (writes outside its store, critical; build time only).
+- **ES:** Laravel 13.48.0, Symfony 8.2.2 (avisos del 16-12-2026), Guzzle 8.8.1 y `altcha-org/altcha` 2.5.0 (versión de seguridad del captcha). `composer audit` y `pnpm audit` limpios.
+  **EN:** Laravel 13.48.0, Symfony 8.2.2 (advisories of 2026-12-16), Guzzle 8.8.1 and `altcha-org/altcha` 2.5.0 (captcha security release). Clean `composer audit` and `pnpm audit`.
 
 ### Cambiado · Changed
 
